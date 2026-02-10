@@ -1,0 +1,5 @@
+*.wav
+*.zip
+output/
+checkpoints/
+__pycache__/

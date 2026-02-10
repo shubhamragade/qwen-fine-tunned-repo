@@ -1,0 +1,6 @@
+qwen-tts
+torch
+librosa
+accelerate
+soundfile
+gdown
